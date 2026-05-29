@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Clone",
+  "description": "A financial charting and technical analysis platform featuring interactive stock/crypto candlestick charts, drawings, volume, technical indicators, simulated real-time order books, watchlists, and an integrated server-side Gemini AI Technical Analyst Copilot with Google Search grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
